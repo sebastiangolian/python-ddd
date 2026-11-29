@@ -1,5 +1,7 @@
 # python-ddd
 
+Requires Python 3.15.
+
 ## Commands
 
 ```bash
