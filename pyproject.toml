@@ -1,6 +1,11 @@
 [tool.black]
 line-length = 120
+target-version = ["py315"]
 
 [tool.isort]
 profile = "black"
 line_length = 120
+py_version = 315
+
+[tool.pytest.ini_options]
+asyncio_default_fixture_loop_scope = "function"
